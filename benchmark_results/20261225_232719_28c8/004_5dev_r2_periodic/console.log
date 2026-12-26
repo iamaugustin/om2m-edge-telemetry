@@ -1,0 +1,20 @@
+[RECEIVER] 2.0-pilot port=9204, spread=0.8
+
+[SETUP] PERIODIC | 5 devices | run=fd7a5fa1 | callback=http://172.26.21.89:9204/notify
+[PROVISION] CNC-001: AE / CNT / SUB
+[VERIFY] callback accepted on port 9204
+[PROVISION] CNC-002: AE / CNT / SUB
+[VERIFY] callback accepted on port 9204
+[PROVISION] CNC-003: AE / CNT / SUB
+[VERIFY] callback accepted on port 9204
+[PROVISION] CNC-004: AE / CNT / SUB
+[VERIFY] callback accepted on port 9204
+[PROVISION] CNC-005: AE / CNT / SUB
+[VERIFY] callback accepted on port 9204
+[READY] 5 device AEs, subscriptions, central reports
+[DRAIN] received 891/900; waiting up to 20s
+[WARN] periodic: raw=900/900, notifications=899, reports=90/90, retained=90, events=30/30, late=18, errors=0
+[RESULT] /home/augustinlu/github/om2m-final-project/benchmark_results/20261225_232719_28c8/004_5dev_r2_periodic/data/20261225_233723_f976/periodic_fd7a5fa1/metrics.json
+
+[SUMMARY] /home/augustinlu/github/om2m-final-project/benchmark_results/20261225_232719_28c8/004_5dev_r2_periodic/data/20261225_233723_f976/comparison.csv
+periodic reports=   90 bytes=   31487 events=30/30 p95=8.0332 s p99=8.034614 s dispatch_p95=0.003733 s

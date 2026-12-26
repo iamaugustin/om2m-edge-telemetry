@@ -1,0 +1,8 @@
+url,result
+http://127.0.0.1:8282/~/mn-cse/mn-name/FP_CNC_001_ec810c68,"OK HTTP 200, RSC=2002"
+http://127.0.0.1:8282/~/mn-cse/mn-name/FP_CNC_002_ec810c68,"OK HTTP 200, RSC=2002"
+http://127.0.0.1:8282/~/mn-cse/mn-name/FP_CNC_003_ec810c68,"OK HTTP 200, RSC=2002"
+http://127.0.0.1:8282/~/mn-cse/mn-name/FP_CNC_004_ec810c68,"OK HTTP 200, RSC=2002"
+http://127.0.0.1:8282/~/mn-cse/mn-name/FP_CNC_005_ec810c68,"OK HTTP 200, RSC=2002"
+http://127.0.0.1:8282/~/mn-cse/mn-name/FP_EDGE_periodic_ec810c68,"OK HTTP 200, RSC=2002"
+http://127.0.0.1:8080/~/in-cse/in-name/FP_EDGE_periodic_ec810c68,"OK HTTP 200, RSC=2002"

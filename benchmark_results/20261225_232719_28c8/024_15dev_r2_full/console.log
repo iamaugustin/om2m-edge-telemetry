@@ -1,0 +1,40 @@
+[RECEIVER] 2.0-pilot port=9224, spread=0.8
+
+[SETUP] FULL | 15 devices | run=948c1b82 | callback=http://172.26.21.89:9224/notify
+[PROVISION] CNC-001: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[PROVISION] CNC-002: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[PROVISION] CNC-003: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[PROVISION] CNC-004: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[PROVISION] CNC-005: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[PROVISION] CNC-006: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[PROVISION] CNC-007: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[PROVISION] CNC-008: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[PROVISION] CNC-009: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[PROVISION] CNC-010: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[PROVISION] CNC-011: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[PROVISION] CNC-012: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[PROVISION] CNC-013: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[PROVISION] CNC-014: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[PROVISION] CNC-015: AE / CNT / SUB
+[VERIFY] callback accepted on port 9224
+[READY] 15 device AEs, subscriptions, central reports
+[DRAIN] received 2053/2700; waiting up to 20s
+[WARN] full: raw=2700/2700, notifications=2081, reports=2081/2700, retained=2081, events=73/90, late=0, errors=0
+[RESULT] /home/augustinlu/github/om2m-final-project/benchmark_results/20261225_232719_28c8/024_15dev_r2_full/data/20261226_004229_6a18/full_948c1b82/metrics.json
+
+[SUMMARY] /home/augustinlu/github/om2m-final-project/benchmark_results/20261225_232719_28c8/024_15dev_r2_full/data/20261226_004229_6a18/comparison.csv
+full     reports= 2081 bytes=  525377 events=73/90 p95=2.02148 s p99=2.023214 s dispatch_p95=0.003339 s

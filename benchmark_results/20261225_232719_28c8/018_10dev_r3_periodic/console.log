@@ -1,0 +1,30 @@
+[RECEIVER] 2.0-pilot port=9218, spread=0.8
+
+[SETUP] PERIODIC | 10 devices | run=19be4927 | callback=http://172.26.21.89:9218/notify
+[PROVISION] CNC-001: AE / CNT / SUB
+[VERIFY] callback accepted on port 9218
+[PROVISION] CNC-002: AE / CNT / SUB
+[VERIFY] callback accepted on port 9218
+[PROVISION] CNC-003: AE / CNT / SUB
+[VERIFY] callback accepted on port 9218
+[PROVISION] CNC-004: AE / CNT / SUB
+[VERIFY] callback accepted on port 9218
+[PROVISION] CNC-005: AE / CNT / SUB
+[VERIFY] callback accepted on port 9218
+[PROVISION] CNC-006: AE / CNT / SUB
+[VERIFY] callback accepted on port 9218
+[PROVISION] CNC-007: AE / CNT / SUB
+[VERIFY] callback accepted on port 9218
+[PROVISION] CNC-008: AE / CNT / SUB
+[VERIFY] callback accepted on port 9218
+[PROVISION] CNC-009: AE / CNT / SUB
+[VERIFY] callback accepted on port 9218
+[PROVISION] CNC-010: AE / CNT / SUB
+[VERIFY] callback accepted on port 9218
+[READY] 10 device AEs, subscriptions, central reports
+[DRAIN] received 1786/1800; waiting up to 20s
+[WARN] periodic: raw=1800/1800, notifications=1792, reports=180/180, retained=180, events=60/60, late=30, errors=0
+[RESULT] /home/augustinlu/github/om2m-final-project/benchmark_results/20261225_232719_28c8/018_10dev_r3_periodic/data/20261226_002215_57f8/periodic_19be4927/metrics.json
+
+[SUMMARY] /home/augustinlu/github/om2m-final-project/benchmark_results/20261225_232719_28c8/018_10dev_r3_periodic/data/20261226_002215_57f8/comparison.csv
+periodic reports=  180 bytes=   62952 events=60/60 p95=8.016756 s p99=8.021128 s dispatch_p95=0.003578 s

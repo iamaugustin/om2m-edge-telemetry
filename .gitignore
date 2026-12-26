@@ -1,0 +1,26 @@
+# Local OM2M build artifacts
+.om2m-build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local preliminary experiments
+/results/
+
+# Editor and system
+.vscode/
+.idea/
+.DS_Store
+
+# Local environment
+.env
+
+# Keep only the formal experiment batch
+/benchmark_results/*
+!/benchmark_results/20261225_232719_28c8/
+
+# Regenerated analysis output
+/analysis/reproduced/

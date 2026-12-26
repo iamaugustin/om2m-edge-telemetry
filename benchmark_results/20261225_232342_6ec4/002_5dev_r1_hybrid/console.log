@@ -1,0 +1,19 @@
+[RECEIVER] 2.0-pilot port=9152, spread=0.8
+
+[SETUP] HYBRID | 5 devices | run=df51d974 | callback=http://172.26.21.89:9152/notify
+[PROVISION] CNC-001: AE / CNT / SUB
+[VERIFY] callback accepted on port 9152
+[PROVISION] CNC-002: AE / CNT / SUB
+[VERIFY] callback accepted on port 9152
+[PROVISION] CNC-003: AE / CNT / SUB
+[VERIFY] callback accepted on port 9152
+[PROVISION] CNC-004: AE / CNT / SUB
+[VERIFY] callback accepted on port 9152
+[PROVISION] CNC-005: AE / CNT / SUB
+[VERIFY] callback accepted on port 9152
+[READY] 5 device AEs, subscriptions, central reports
+[PASS] hybrid: raw=100/100, notifications=100, reports=30/30, retained=30, events=10/10, late=0, errors=0
+[RESULT] /home/augustinlu/github/om2m-final-project/benchmark_results/20261225_232342_6ec4/002_5dev_r1_hybrid/data/20261225_232431_2025/hybrid_df51d974/metrics.json
+
+[SUMMARY] /home/augustinlu/github/om2m-final-project/benchmark_results/20261225_232342_6ec4/002_5dev_r1_hybrid/data/20261225_232431_2025/comparison.csv
+hybrid   reports=   30 bytes=    8526 events=10/10 p95=0.047496 s p99=0.047496 s dispatch_p95=0.003473 s

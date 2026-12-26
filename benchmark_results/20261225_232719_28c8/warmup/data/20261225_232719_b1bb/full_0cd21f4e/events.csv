@@ -1,0 +1,6 @@
+event,onset_s,detected,latency_s
+CNC-001:W0,2.0,True,0.039956
+CNC-002:W0,3.16,True,0.096117
+CNC-003:W0,4.32,True,0.044011
+CNC-004:W0,2.48,True,0.150486
+CNC-005:W0,3.64,True,0.15544

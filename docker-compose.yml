@@ -1,0 +1,34 @@
+name: om2m-final
+
+services:
+  in-cse:
+    build:
+      context: ./.om2m-build/in-cse
+      dockerfile: ../../docker/Dockerfile
+    image: om2m-final-in-cse:latest
+    container_name: om2m-final-in-cse
+    ports:
+      - "127.0.0.1:8080:8080"
+    stdin_open: true
+    tty: true
+    networks:
+      - om2m-network
+
+  mn-cse:
+    build:
+      context: ./.om2m-build/mn-cse
+      dockerfile: ../../docker/Dockerfile
+    image: om2m-final-mn-cse:latest
+    container_name: om2m-final-mn-cse
+    depends_on:
+      - in-cse
+    ports:
+      - "127.0.0.1:8282:8282"
+    stdin_open: true
+    tty: true
+    networks:
+      - om2m-network
+
+networks:
+  om2m-network:
+    driver: bridge

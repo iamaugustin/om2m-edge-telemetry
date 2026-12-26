@@ -1,0 +1,19 @@
+[RECEIVER] 2.0-pilot port=9208, spread=0.8
+
+[SETUP] FULL | 5 devices | run=2b68f331 | callback=http://172.26.21.89:9208/notify
+[PROVISION] CNC-001: AE / CNT / SUB
+[VERIFY] callback accepted on port 9208
+[PROVISION] CNC-002: AE / CNT / SUB
+[VERIFY] callback accepted on port 9208
+[PROVISION] CNC-003: AE / CNT / SUB
+[VERIFY] callback accepted on port 9208
+[PROVISION] CNC-004: AE / CNT / SUB
+[VERIFY] callback accepted on port 9208
+[PROVISION] CNC-005: AE / CNT / SUB
+[VERIFY] callback accepted on port 9208
+[READY] 5 device AEs, subscriptions, central reports
+[PASS] full: raw=900/900, notifications=900, reports=900/900, retained=900, events=30/30, late=0, errors=0
+[RESULT] /home/augustinlu/github/om2m-final-project/benchmark_results/20261225_232719_28c8/008_5dev_r3_full/data/20261225_235035_4ed0/full_2b68f331/metrics.json
+
+[SUMMARY] /home/augustinlu/github/om2m-final-project/benchmark_results/20261225_232719_28c8/008_5dev_r3_full/data/20261225_235035_4ed0/comparison.csv
+full     reports=  900 bytes=  227289 events=30/30 p95=0.034423 s p99=0.037891 s dispatch_p95=0.003741 s

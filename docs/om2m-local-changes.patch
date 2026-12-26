@@ -1,0 +1,23 @@
+diff --git a/org.eclipse.om2m.commons/src/main/java/org/eclipse/om2m/commons/resource/FilterGroup.java b/org.eclipse.om2m.commons/src/main/java/org/eclipse/om2m/commons/resource/FilterGroup.java
+index 8f1b1708..2209ae36 100644
+--- a/org.eclipse.om2m.commons/src/main/java/org/eclipse/om2m/commons/resource/FilterGroup.java
++++ b/org.eclipse.om2m.commons/src/main/java/org/eclipse/om2m/commons/resource/FilterGroup.java
+@@ -325,6 +325,9 @@ public class FilterGroup {
+ 	 * 
+ 	 */
+ 	public BigInteger getResourceType() {
++		if (resourceType == null || resourceType.isEmpty()) {
++			return null;
++		}
+ 		return new BigInteger(resourceType);
+ 	}
+ 
+@@ -348,7 +351,7 @@ public class FilterGroup {
+ 	 * 
+ 	 */
+ 	public void setResourceType(BigInteger value) {
+-		this.resourceType = value.toString();
++		this.resourceType = (value == null)? null : value.toString();
+ 	}
+ 
+ 	public void setResourceType(String value) {

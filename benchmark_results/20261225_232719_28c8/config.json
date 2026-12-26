@@ -1,0 +1,27 @@
+{
+  "nu_host": "172.26.21.89",
+  "devices": [
+    5,
+    10,
+    15
+  ],
+  "duration": 180,
+  "repeats": 3,
+  "window": 10,
+  "interval": 1,
+  "spread": 0.8,
+  "seed": 42,
+  "port": 9200,
+  "in_pid": 6081,
+  "docker_container": "om2m_mncse",
+  "sample_interval": 1,
+  "docker_interval": 5,
+  "pause": 3,
+  "cleanup": true,
+  "skip_warmup": false,
+  "reporting": "/home/augustinlu/github/om2m-final-project/om2m_reporting.py",
+  "mn": "http://127.0.0.1:8282/~/mn-cse/mn-name",
+  "in_cse": "http://127.0.0.1:8080/~/in-cse/in-name",
+  "origin": "admin:admin",
+  "output": "benchmark_results"
+}
